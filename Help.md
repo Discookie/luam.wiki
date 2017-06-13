@@ -23,6 +23,8 @@ Help
 ## Examples
 - `luam input.lua`
     - input.lua -> input*_o*.lua
+- `luam folder/input.lua`
+    - folder/input.lua -> *folder/*input_o.lua
 - `luam input output`
     - input*.lua* -> output*.lua*
 - `luam input1 output1 input2 output2 input3`
